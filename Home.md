@@ -50,7 +50,7 @@ signingConfigs {
 
 #### SecureSharedPrefs
 
-This is Android Shared preference wrapper that encrypts the values of Shared Preferences using AES 128, CBC, andPKCS5 padding with integrity checking in the form of a SHA 256 hash. Each key is stored as a one way SHA 256 hash. Both keys and values are base64 encoded before storing into prefs xml file. ****By default the generated keyis stored in the backing preferences file and so can be read and extracted by root user****. Recommend use the user password generated option as added in v0.1.0.
+This is Android Shared preference wrapper that encrypts the values of Shared Preferences using AES 128, CBC, andPKCS5 padding with integrity checking in the form of a SHA 256 hash. Each key is stored as a one way SHA 256 hash. Both keys and values are base64 encoded before storing into prefs xml file. ***By default the generated keyis stored in the backing preferences file and so can be read and extracted by root user***. Recommend use the user password generated option as added in v0.1.0.
 
 This will use the default shared pref file
 ```
